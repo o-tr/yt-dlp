@@ -595,7 +595,7 @@ def create_parser():
     )
     network.add_option(
         '-4', '--force-ipv4',
-        action='store_const', const='0.0.0.0', dest='source_address',
+        action='store_const', const='0.0.0.0', dest='source_address', default='0.0.0.0',
         help='Make all connections via IPv4',
     )
     network.add_option(
